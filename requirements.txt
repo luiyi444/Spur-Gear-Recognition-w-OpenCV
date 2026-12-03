@@ -1,0 +1,12 @@
+# Core dependencies
+opencv-python-headless>=4.8
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+pandas>=2.1
+scikit-image>=0.22
+pillow>=10.0
+
+# Optional: for Jupyter notebook support
+jupyter>=1.0
+ipykernel>=6.0
